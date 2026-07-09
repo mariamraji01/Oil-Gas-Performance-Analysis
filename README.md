@@ -19,7 +19,7 @@ This project demonstrates an end-to-end analytics workflow using Power BI, from 
 
 ---
 
-## 🎯 Business Objectives
+##  Business Objectives
 
 This project answers key business questions, including:
 
@@ -36,6 +36,8 @@ This project answers key business questions, including:
 ## 📊 Dashboard Pages
 
 ### Financial Performance Overview
+
+
 
 Designed for executives to monitor overall business performance.
 
