@@ -7,9 +7,7 @@ An end-to-end Power BI Business Intelligence project that transforms operational
 > **Project Preview**
 
 <!-- Replace these with your dashboard images -->
-![Project Cover]https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Cover%20Image.png
-
-![Operational Dashboard](images/operational_dashboard.png)
+![Project Cover](https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Cover%20Image.png)
 
 ---
 
