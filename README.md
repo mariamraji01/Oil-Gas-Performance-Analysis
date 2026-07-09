@@ -195,4 +195,4 @@ I'm **Mariam Raji**, a Geophysics graduate passionate about applying Data Analyt
 
 This project is part of my data analytics portfolio, where I combine my geoscience background with business intelligence to transform data into actionable insights.
 
-📫 Feel free to connect with me on **LinkedIn** or explore more of my projects here on GitHub.
+📫 Feel free to connect with me on **[LinkedIn](www.linkedin.com/in/mariam-raji055)** or explore more of my projects here on GitHub.
