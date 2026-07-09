@@ -74,6 +74,7 @@ The dashboard includes:
 ## 🛠️ Data Preparation
 ![Data Cleaning](https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Data%20Cleaning.jpg)
 
+![Star Schema](https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Star%20Schema.jpg)
 
 The dataset was prepared through the following steps:
 
