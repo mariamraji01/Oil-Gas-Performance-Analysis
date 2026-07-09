@@ -37,6 +37,7 @@ This project answers key business questions, including:
 
 ### Financial Performance Overview
 
+![Financial Performance](https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Financial%20Performance%20Overview%20.jpeg)
 
 
 Designed for executives to monitor overall business performance.
