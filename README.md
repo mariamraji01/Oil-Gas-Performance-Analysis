@@ -189,10 +189,12 @@ Business Insights
 
 ---
 
-## 👩🏽‍💻 About Me
+## 👩‍💻 Author
 
-I'm **Mariam Raji**, a Geophysics graduate passionate about applying Data Analytics to solve real-world problems in the Oil & Gas industry.
+**Raji Mariam**
 
-This project is part of my data analytics portfolio, where I combine my geoscience background with business intelligence to transform data into actionable insights.
+Data Analyst | Power BI | SQL | Data Storytelling
 
-📫 Feel free to connect with me on **[LinkedIn](www.linkedin.com/in/mariam-raji055)** or explore more of my projects here on GitHub.
+### Connect With Me
+- LinkedIn: www.linkedin.com/in/mariam-raji055
+- Email: mariamraji50@gmail.com
