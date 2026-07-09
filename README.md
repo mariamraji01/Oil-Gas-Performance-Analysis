@@ -56,6 +56,7 @@ The dashboard includes:
 ---
 
 ### Operational Efficiency & Asset Reliability
+![Risk & Reliability](https://github.com/mariamraji01/Oil-Gas-Performance-Analysis/blob/main/Risk%20%26%20Reliability.jpeg)
 
 Designed to monitor operational health and asset performance.
 
